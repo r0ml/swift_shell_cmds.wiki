@@ -2,10 +2,10 @@ Welcome to the swift_shell_cmds wiki!
 
 This repository implements the following commands:
 
-alias
-apply
-basename
-chroot
+- [[alias]]
+- [[apply]]
+- [[basename]]
+- [[chroot]]
 date
 dirname
 echo
