@@ -1,0 +1,2 @@
+Despite the name of this folder, the command implemented here in the original `shell_cmds` repository is `ash` -- which
+is not distributed as part of macOS.  Therefore, the source code in this subdirectory has not been converted to Swift.
