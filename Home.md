@@ -1,6 +1,6 @@
 Welcome to the swift_shell_cmds wiki!
 
-This repository implements the following commands:
+By and large, each subdirectory in the original repository implements the corresponding shell command.  These subdirectories are: 
 
 - [[alias]]
 - [[apply]]
